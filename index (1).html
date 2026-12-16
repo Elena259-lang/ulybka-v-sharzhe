@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#21324a">
+<title>Улыбка в шарже — авторские работы на заказ</title>
+<style>
+:root{--navy:#21324a;--cream:#fff9f1;--gold:#e9b957;--ink:#24354d}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:3}
+.nav{max-width:1100px;margin:auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:white;text-decoration:none;font-weight:800;font-size:1.15rem}
+.brand img{height:48px;max-width:180px;object-fit:contain}.brand-name{display:inline}
+.links{display:flex;gap:16px;flex-wrap:wrap}.links a{color:white;text-decoration:none;font-weight:600}
+select{padding:8px;border-radius:8px}
+main{max-width:1100px;margin:auto;padding:28px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:30px 0 50px}
+.eyebrow{color:#9a6b1c;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;color:var(--navy);margin:14px 0 18px}
+.hero p{font-size:1.2rem}.hero-photo{width:100%;height:410px;object-fit:cover;border-radius:30px;background:#eee}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;text-decoration:none;border:0;border-radius:30px;padding:13px 23px;cursor:pointer}
+section{padding:32px 0}h2{font-size:clamp(1.8rem,4vw,2.4rem);line-height:1.2;color:var(--navy);margin:0 0 10px}
+.lead{color:#667085;margin:0 0 22px}
+.cards,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service,.work{background:white;border-radius:20px;overflow:hidden;box-shadow:0 8px 25px #26364a12}
+.service{padding:22px}.service h3{margin:0 0 8px}.service p{margin:0 0 16px;color:#667085}
+.work{margin:0}.work img{width:100%;height:270px;object-fit:cover;display:block;background:#eee}
+.work figcaption{padding:10px 14px;font-weight:700}
+.price-card{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.price-card .price-note{font-weight:800;color:#9a6b1c;margin:0 0 8px}
+.order{background:var(--navy);color:white;border-radius:28px;padding:clamp(22px,5vw,42px)}
+.order h2{color:white}.order .lead,.hint{color:#e3e8ef}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,textarea,form select{font:inherit;padding:14px;border:0;border-radius:11px;width:100%;background:white;color:#24354d}
+textarea{grid-column:1/-1;min-height:120px}form button{justify-self:start}
+.hint{font-size:.92rem;margin:14px 0 0}
+.contact-list{display:flex;flex-wrap:wrap;gap:12px}
+.contact-list a{background:white;color:var(--navy);border-radius:24px;padding:10px 17px;text-decoration:none;font-weight:700}
+footer{text-align:center;background:#17263b;color:#e8edf4;padding:22px}
+@media(max-width:800px){.links{gap:9px}.links a{font-size:.9rem}}
+@media(max-width:720px){.links{display:none}.hero{grid-template-columns:1fr}.hero-photo{height:300px}.cards,.gallery{grid-template-columns:1fr 1fr}.work img{height:220px}}
+@media(max-width:460px){main{padding:20px 15px 45px}.cards,.gallery{grid-template-columns:1fr}.work img{height:280px}form{grid-template-columns:1fr}textarea{grid-column:auto}.brand img{height:40px}}
+</style>
+</head>
+<body>
+<header><nav class="nav">
+<a class="brand" href="#top"><img src="assets/логотип.png" alt="Логотип Улыбка в шарже" onerror="this.onerror=null;this.src='assets/logo.png';this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='inline'}"><span class="brand-name">Улыбка в шарже ✦</span></a>
+<div style="display:flex;align-items:center;gap:15px"><div class="links">
+<a href="#services" data-t="nav1">Услуги</a><a href="#prices" data-t="navp">Цены</a><a href="#gallery" data-t="nav2">Работы</a><a href="#order" data-t="nav3">Заказать</a><a href="#contacts" data-t="nav4">Контакты</a>
+</div><select id="lang" aria-label="Язык"><option value="ru">RU</option><option value="en">EN</option></select></div>
+</nav></header>
+<main id="top">
+<section class="hero"><div><div class="eyebrow" data-t="eyebrow">Авторские работы на заказ</div>
+<h1 data-t="headline">Подарки, которые вызывают улыбку!</h1>
+<p data-t="intro">Шаржи, портреты, открытки и постеры по вашим фотографиям.</p>
+<a class="btn" href="#order" data-t="cta">Обсудить заказ</a></div>
+<img class="hero-photo" src="assets/семейныйпортрет.png" alt="Семейный портрет" onerror="this.onerror=null;this.src='assets/family-portrait.png'"></section>
+<section id="services"><h2 data-t="services">Что я создаю</h2><p class="lead" data-t="servicesLead">Индивидуальные подарки с характером и настроением.</p>
+<div class="cards">
+<article class="service"><h3 data-t="s1">Шаржи</h3><p data-t="sd1">Яркие и добрые шаржи по вашим фотографиям.</p></article>
+<article class="service"><h3 data-t="s2">Портреты</h3><p data-t="sd2">Семейные, личные и праздничные портреты.</p></article>
+<article class="service"><h3 data-t="s3">Открытки и постеры</h3><p data-t="sd3">Оригинальное оформление для особенного события.</p></article>
+</div></section>
+<section id="prices"><h2 data-t="prices">Цены и стоимость работ</h2><p class="lead" data-t="pricesLead">Каждая работа создаётся индивидуально с учётом ваших пожеланий.</p>
+<div class="cards">
+<article class="service price-card"><h3 data-t="p1">🎨 Шаржи</h3><p data-t="priceIndividual" class="price-note">Стоимость рассчитывается индивидуально</p><a class="btn" href="#order" data-t="priceCta">Узнать стоимость</a></article>
+<article class="service price-card"><h3 data-t="p2">🖼️ Портреты</h3><p data-t="priceIndividual" class="price-note">Стоимость рассчитывается индивидуально</p><a class="btn" href="#order" data-t="priceCta">Узнать стоимость</a></article>
+<article class="service price-card"><h3 data-t="p3">💌 Открытки и постеры</h3><p data-t="priceIndividual" class="price-note">Стоимость рассчитывается индивидуально</p><a class="btn" href="#order" data-t="priceCta">Узнать стоимость</a></article>
+</div><p class="lead" style="margin-top:18px" data-t="specialPrice">Особые и индивидуальные заказы — по договорённости.</p></section>
+<section id="gallery"><h2 data-t="gallery">Немного моих работ</h2><p class="lead" data-t="galleryLead">Здесь будут появляться новые примеры — галерею можно пополнять.</p>
+<div class="gallery">
+<figure class="work"><img src="assets/caricature-alena.png" alt="Шарж Алёна"><figcaption data-t="w1">Шарж на заказ</figcaption></figure>
+<figure class="work"><img src="assets/caricature-katya.png" alt="Шарж Катя"><figcaption data-t="w2">Персональный шарж</figcaption></figure>
+<figure class="work"><img src="assets/семейныйпортрет.png" alt="Семейный портрет" onerror="this.onerror=null;this.src='assets/family-portrait.png'"><figcaption data-t="w3">Семейный портрет</figcaption></figure>
+<figure class="work"><img src="assets/new-year-girl.png" alt="Новогодняя иллюстрация"><figcaption data-t="w4">Праздничная иллюстрация</figcaption></figure>
+<figure class="work"><img src="assets/new-year-santa.png" alt="Новогодняя открытка"><figcaption data-t="w5">Новогодняя открытка</figcaption></figure>
+</div></section>
+<section id="order"><div class="order"><h2 data-t="order">Расскажите, что хотите создать</h2><p class="lead" data-t="orderLead">Напишите пару слов о задумке — я свяжусь с вами.</p>
+<form id="request"><input id="name" required placeholder="Ваше имя"><input id="contact" required placeholder="Email или телефон">
+<select id="method"><option>WhatsApp</option><option>Telegram</option><option>Email</option></select>
+<textarea id="idea" required placeholder="Опишите вашу идею"></textarea><button class="btn" type="submit" data-t="send">Отправить заявку</button></form>
+<p class="hint" data-t="hint">Фото-референсы можно отправить отдельно через мессенджер после первого сообщения.</p></div></section>
+<section id="contacts"><h2 data-t="contacts">Контакты</h2><p class="lead" data-t="contactLead">Выберите удобный способ связи.</p>
+<div class="contact-list"><a href="https://wa.me/79512753095" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/elena18071990" target="_blank" rel="noopener">Telegram</a><a href="mailto:mama.lena.ya@mail.ru">Email</a></div></section>
+</main><footer>© <span id="year"></span> <span data-t="footer">Улыбка в шарже · Авторские работы на заказ</span></footer>
+<script>
+const T={
+ru:{nav1:"Услуги",navp:"Цены",nav2:"Работы",nav3:"Заказать",nav4:"Контакты",eyebrow:"Авторские работы на заказ",headline:"Подарки, которые вызывают улыбку!",intro:"Шаржи, портреты, открытки и постеры по вашим фотографиям.",cta:"Обсудить заказ",services:"Что я создаю",servicesLead:"Индивидуальные подарки с характером и настроением.",s1:"Шаржи",sd1:"Яркие и добрые шаржи по вашим фотографиям.",s2:"Портреты",sd2:"Семейные, личные и праздничные портреты.",s3:"Открытки и постеры",sd3:"Оригинальное оформление для особенного события.",prices:"Цены и стоимость работ",pricesLead:"Каждая работа создаётся индивидуально с учётом ваших пожеланий.",p1:"🎨 Шаржи",p2:"🖼️ Портреты",p3:"💌 Открытки и постеры",priceIndividual:"Стоимость рассчитывается индивидуально",priceCta:"Узнать стоимость",specialPrice:"Особые и индивидуальные заказы — по договорённости.",gallery:"Немного моих работ",galleryLead:"Здесь будут появляться новые примеры — галерею можно пополнять.",w1:"Шарж на заказ",w2:"Персональный шарж",w3:"Семейный портрет",w4:"Праздничная иллюстрация",w5:"Новогодняя открытка",order:"Расскажите, что хотите создать",orderLead:"Напишите пару слов о задумке — я свяжусь с вами.",send:"Отправить заявку",hint:"Фото-референсы можно отправить отдельно через мессенджер после первого сообщения.",contacts:"Контакты",contactLead:"Выберите удобный способ связи.",footer:"Улыбка в шарже · Авторские работы на заказ"},
+en:{nav1:"Services",navp:"Prices",nav2:"Portfolio",nav3:"Order",nav4:"Contacts",eyebrow:"Custom artwork",headline:"Gifts that bring a smile!",intro:"Caricatures, portraits, greeting cards and posters based on your photos.",cta:"Discuss an order",services:"What I create",servicesLead:"Personalised gifts full of character and warmth.",s1:"Caricatures",sd1:"Bright, friendly caricatures based on your photos.",s2:"Portraits",sd2:"Family, personal and celebration portraits.",s3:"Cards & posters",sd3:"Original artwork for your special occasion.",prices:"Prices",pricesLead:"Every artwork is created individually to match your wishes.",p1:"🎨 Caricatures",p2:"🖼️ Portraits",p3:"💌 Cards & posters",priceIndividual:"Price is calculated individually",priceCta:"Ask for a quote",specialPrice:"Special and custom orders are priced by arrangement.",gallery:"A few examples of my work",galleryLead:"New examples will be added here — the gallery can grow over time.",w1:"Custom caricature",w2:"Personal caricature",w3:"Family portrait",w4:"Holiday illustration",w5:"Christmas card",order:"Tell me what you would like to create",orderLead:"Share a few details about your idea and I will get in touch.",send:"Send request",hint:"You can send reference photos separately via messenger after your first message.",contacts:"Contacts",contactLead:"Choose the way that works best for you.",footer:"Smile in Caricature · Custom artwork"}
+};
+function language(l){document.documentElement.lang=l;document.querySelectorAll("[data-t]").forEach(x=>x.textContent=T[l][x.dataset.t]);document.getElementById("name").placeholder=l==="ru"?"Ваше имя":"Your name";document.getElementById("contact").placeholder=l==="ru"?"Email или телефон":"Email or phone";document.getElementById("idea").placeholder=l==="ru"?"Опишите вашу идею":"Describe your idea";}
+document.getElementById("lang").addEventListener("change",e=>language(e.target.value));language("ru");document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("request").addEventListener("submit",e=>{e.preventDefault();let n=document.getElementById("name").value,c=document.getElementById("contact").value,m=document.getElementById("method").value,i=document.getElementById("idea").value;let msg=`Здравствуйте! Меня зовут ${n}. Мой контакт: ${c}. Хочу заказать: ${i}`;if(m==="WhatsApp")window.open("https://wa.me/79512753095?text="+encodeURIComponent(msg),"_blank");else if(m==="Telegram"){window.open("https://t.me/elena18071990","_blank");alert("Отправьте текст заявки в открывшемся Telegram.");}else location.href="mailto:mama.lena.ya@mail.ru?subject="+encodeURIComponent("Заявка с сайта")+"&body="+encodeURIComponent(msg);});
+</script></body></html>
